@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+build/
+dist/
+*.spec
+results/
+*.pcapng
+*.pcap
+development.diff
+STATUS.md
+TEST-MATRIX.md
+*.etl
+*.vmdk
+*.sqlite
+.env
